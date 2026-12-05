@@ -7,4 +7,7 @@ allowBuilds:
   unrs-resolver: true
 verifyDepsBeforeRun: false
 overrides:
-  minimatch: 11.0.1
+  minimatch: 11.0.8
+minimumReleaseAgeExclude:
+  # Renovate security update: minimatch@11.0.8
+  - minimatch@11.0.8
